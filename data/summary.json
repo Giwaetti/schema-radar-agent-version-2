@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:53:22+00:00",
+  "generated_at": "2026-12-02T05:47:45+00:00",
   "total": 3,
   "by_stage": {
     "hot": 2,
@@ -17,7 +17,7 @@
     "ready": 3
   },
   "diagnostics": {
-    "source_raw_count": 12,
+    "source_raw_count": 11,
     "search_raw_count": 5,
     "source_scored_count": 1,
     "search_scored_count": 2,
