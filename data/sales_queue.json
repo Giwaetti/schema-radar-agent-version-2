@@ -9,7 +9,7 @@
     "source_item_url": "https://wordpress.org/support/topic/elementor-faqpage-schema-bug/",
     "summary": "Hi Elementor Support Team, After the latest Elementor update, I've encountered a critical issue with the FAQPage schema markup. Although the content displays correctly on the frontend, the generated JSON-LD is missing the \"text\" field within the acceptedAnswer object, causing errors in Google Search Console. This issue directly affects SEO, as Google is unable to properly validate the FAQ ...",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:28+00:00",
+    "discovered_at": "2026-12-04T23:16:01+00:00",
     "stage": "hot",
     "score": 25,
     "score_breakdown": {
@@ -85,7 +85,7 @@
     "source_item_url": "https://wordpress.org/support/topic/schema-for-faqs/",
     "summary": "I have faq on my product page but it doesn't generate schema . I then looked to do it manually but I need a reference to a custom field to define it using the \" Schema & Structured Data for WP & AMP \" plugin. Any other way to add schema ?",
     "published_at": null,
-    "discovered_at": "2026-12-04T08:56:28+00:00",
+    "discovered_at": "2026-12-04T23:16:01+00:00",
     "stage": "hot",
     "score": 13,
     "score_breakdown": {
