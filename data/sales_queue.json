@@ -9,7 +9,7 @@
     "source_item_url": "https://wordpress.org/support/topic/elementor-faqpage-schema-bug/",
     "summary": "Hi Elementor Support Team, After the latest Elementor update, I've encountered a critical issue with the FAQPage schema markup. Although the content displays correctly on the frontend, the generated JSON-LD is missing the \"text\" field within the acceptedAnswer object, causing errors in Google Search Console. This issue directly affects SEO, as Google is unable to properly validate the FAQ ...",
     "published_at": null,
-    "discovered_at": "2026-12-03T10:15:11+00:00",
+    "discovered_at": "2026-12-04T08:56:28+00:00",
     "stage": "hot",
     "score": 25,
     "score_breakdown": {
@@ -76,27 +76,27 @@
     "sent_at": null
   },
   {
-    "item_id": "1e644d11701affe7",
+    "item_id": "d1a81c6f214f485b",
     "source": "Search WordPress Support",
     "source_id": "search-wordpress",
     "source_type": "forum",
     "source_url": "search:site:wordpress.org/support/topic faq schema problem",
-    "title": "Facing issue in Faqs Schema - WordPress.org",
-    "source_item_url": "https://wordpress.org/support/topic/facing-issue-in-faqs-schema/",
-    "summary": "When I check the code in testing tools after generating the schema , it works fine. However, after publishing the article and checking through Search Console testing, it's unable to display, even though the schema code is present. Initially, everything was fine, but I've encountered this issue in the last 5 to 6 posts.",
+    "title": "Schema for FAQs - WordPress.org",
+    "source_item_url": "https://wordpress.org/support/topic/schema-for-faqs/",
+    "summary": "I have faq on my product page but it doesn't generate schema . I then looked to do it manually but I need a reference to a custom field to define it using the \" Schema & Structured Data for WP & AMP \" plugin. Any other way to add schema ?",
     "published_at": null,
-    "discovered_at": "2026-12-03T10:15:11+00:00",
-    "stage": "warm",
-    "score": 11,
+    "discovered_at": "2026-12-04T08:56:28+00:00",
+    "stage": "hot",
+    "score": 13,
     "score_breakdown": {
-      "schema_hits": [],
+      "schema_hits": [
+        "structured data"
+      ],
       "strict_schema_hits": [
-        "schema"
+        "schema",
+        "structured data"
       ],
-      "intent_hits": [
-        "issue",
-        "search console"
-      ],
+      "intent_hits": [],
       "platform_hits": [
         "wordpress"
       ],
@@ -106,9 +106,7 @@
       "negative_hits": [],
       "hard_reject_hits": [],
       "general_reddit_reject_hits": [],
-      "title_signal_hits": [
-        "issue"
-      ],
+      "title_signal_hits": [],
       "schema_source": true,
       "native_action_source": false,
       "general_reddit_source": false,
@@ -118,28 +116,25 @@
       "wordpress"
     ],
     "issue_types": [],
-    "intent_flags": [
-      "issue",
-      "search console"
-    ],
+    "intent_flags": [],
     "business_name": null,
     "business_site": null,
-    "offer_fit": "AI Visibility Kit",
-    "offer_reason": "Lead with the DIY schema kit as the simplest next step.",
+    "offer_fit": "Done-for-you / service",
+    "offer_reason": "Treat this as a direct service lead first.",
     "audit": {
       "business_site": null,
       "schema_present": null,
       "notes": ""
     },
     "sales_route": "forum_reply",
-    "cta_label": "Get the AI Visibility Kit",
-    "cta_destination": "https://schemaagent.gumroad.com/l/rfces",
-    "subject_draft": "AI Visibility Kit could help with: Facing issue in Faqs Schema - WordPress.org",
-    "message_draft": "I’d separate the indexing side from the markup side first, because coverage issues and structured-data issues often get mixed together.\n\nI’d check these first:\n- Separate indexing/crawling symptoms from markup symptoms first.\n- Test one representative URL end-to-end before changing the whole site.\n- Confirm the canonical page is the same page that actually contains the live markup.\n\nIf you want the faster DIY route after checking that, the closest fit is here: https://schemaagent.gumroad.com/l/rfces",
-    "follow_up_draft": "Quick follow-up on 'Facing issue in Faqs Schema - WordPress.org': if you want the faster DIY route, the closest fit is here: https://schemaagent.gumroad.com/l/rfces. Questions: schemaagent@gmail.com.",
+    "cta_label": "Email for direct help",
+    "cta_destination": "mailto:schemaagent@gmail.com",
+    "subject_draft": "Direct schema help for: Schema for FAQs - WordPress.org",
+    "message_draft": "This looks more like a markup-generation or duplicate-output problem than a generic SEO issue.\n\nI’d check these first:\n- Validate the final live JSON-LD, not just the plugin UI output.\n- Check for duplicate/conflicting schema from theme + plugin combinations.\n- Make sure the entity type and required properties match the actual page intent.\n\nIf you want, send the live URL and current markup/feed source to schemaagent@gmail.com and I’ll tell you where I’d look first.",
+    "follow_up_draft": "Quick follow-up on 'Schema for FAQs - WordPress.org': if you still want hands-on help, send the live URL and the current markup/feed source to schemaagent@gmail.com and I’ll point you to the first layer I’d test.",
     "status": "ready",
     "contact_method": "forum_reply",
-    "contact_target": "https://wordpress.org/support/topic/facing-issue-in-faqs-schema/",
+    "contact_target": "https://wordpress.org/support/topic/schema-for-faqs/",
     "sent_at": null
   }
 ]
