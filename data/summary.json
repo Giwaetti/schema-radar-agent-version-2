@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-04T23:16:01+00:00",
-  "total": 2,
+  "generated_at": "2026-12-05T07:48:20+00:00",
+  "total": 1,
   "by_stage": {
-    "hot": 2
+    "warm": 1
   },
   "by_offer": {
-    "Done-for-you / service": 2
+    "AI Visibility Kit": 1
   },
   "by_source": {
-    "Search WordPress Support": 2
+    "Search WordPress Support": 1
   },
   "by_status": {
-    "ready": 2
+    "ready": 1
   },
   "diagnostics": {
-    "source_raw_count": 11,
+    "source_raw_count": 10,
     "search_raw_count": 5,
     "source_scored_count": 0,
-    "search_scored_count": 2,
-    "stale_search_dropped_count": 3,
-    "final_lead_count": 2,
+    "search_scored_count": 1,
+    "stale_search_dropped_count": 4,
+    "final_lead_count": 1,
     "search_queries": [
       {
         "group": "wordpress",
