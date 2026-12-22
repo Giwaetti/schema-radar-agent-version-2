@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:55:37+00:00",
+  "generated_at": "2026-12-22T06:44:50+00:00",
   "total": 0,
   "by_stage": {},
   "by_offer": {},
@@ -17,37 +17,37 @@
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic faq schema problem",
         "result_count": 0,
-        "error": ""
+        "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic schema markup issue",
         "result_count": 0,
-        "error": ""
+        "error": "ReadTimeout: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Read timed out. (read timeout=25)"
       },
       {
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic structured data error",
         "result_count": 0,
-        "error": ""
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='html.duckduckgo.com', port=443) at 0x7f8a9bf89650>, 'Connection to html.duckduckgo.com timed out. (connect timeout=25)'))"
       },
       {
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic rich results invalid",
         "result_count": 0,
-        "error": ""
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='html.duckduckgo.com', port=443) at 0x7f8a9bf8a4d0>, 'Connection to html.duckduckgo.com timed out. (connect timeout=25)'))"
       },
       {
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic product schema",
         "result_count": 0,
-        "error": ""
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='html.duckduckgo.com', port=443) at 0x7f8a9bf8b3d0>, 'Connection to html.duckduckgo.com timed out. (connect timeout=25)'))"
       },
       {
         "group": "wordpress",
         "query": "site:wordpress.org/support/topic review schema",
         "result_count": 0,
-        "error": ""
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='html.duckduckgo.com', port=443): Max retries exceeded with url: /html/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='html.duckduckgo.com', port=443) at 0x7f8a9bf94350>, 'Connection to html.duckduckgo.com timed out. (connect timeout=25)'))"
       }
     ]
   }
