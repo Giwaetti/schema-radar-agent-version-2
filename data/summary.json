@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T15:48:04+00:00",
+  "generated_at": "2026-12-23T21:20:03+00:00",
   "total": 0,
   "by_stage": {},
   "by_offer": {},
   "by_source": {},
   "by_status": {},
   "diagnostics": {
-    "source_raw_count": 11,
+    "source_raw_count": 10,
     "search_raw_count": 0,
     "source_scored_count": 0,
     "search_scored_count": 0,
