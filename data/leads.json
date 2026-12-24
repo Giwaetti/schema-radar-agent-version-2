@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "item_id": "6135c92e2478df2c",
+    "source": "WordPress Support - Yoast SEO",
+    "source_id": "wordpress-yoast-support",
+    "source_type": "forum",
+    "source_url": "https://wordpress.org/support/plugin/wordpress-seo/",
+    "title": "Remove publication and modified dates from schema for one page",
+    "source_item_url": "https://wordpress.org/support/topic/remove-publication-and-modified-dates-from-schema-for-one-page/",
+    "summary": "",
+    "published_at": null,
+    "discovered_at": "2026-12-24T15:42:37+00:00",
+    "stage": "watch",
+    "score": 7,
+    "score_breakdown": {
+      "schema_hits": [],
+      "strict_schema_hits": [
+        "schema"
+      ],
+      "intent_hits": [],
+      "platform_hits": [],
+      "issue_hits": [],
+      "visibility_hits": [],
+      "ecom_search_hits": [],
+      "negative_hits": [],
+      "hard_reject_hits": [],
+      "general_reddit_reject_hits": [],
+      "title_signal_hits": [],
+      "schema_source": true,
+      "native_action_source": true,
+      "general_reddit_source": false,
+      "ecom_platform_source": true
+    },
+    "platforms": [],
+    "issue_types": [],
+    "intent_flags": [],
+    "business_name": null,
+    "business_site": null,
+    "offer_fit": "AI Visibility Kit",
+    "offer_reason": "Lead with the DIY schema kit as the simplest next step.",
+    "audit": {
+      "business_site": null,
+      "schema_present": null,
+      "notes": ""
+    },
+    "sales_route": "forum_reply",
+    "cta_label": "Get the AI Visibility Kit",
+    "cta_destination": "https://schemaagent.gumroad.com/l/rfces",
+    "subject_draft": "AI Visibility Kit could help with: Remove publication and modified dates from schema for one page",
+    "message_draft": "This looks like a real structured-data / search-visibility implementation issue.\n\nI’d check these first:\n- Check the final rendered HTML/JSON-LD on the live URL.\n- Look for duplicate output from theme + plugin combinations.\n- Test one clean representative page first before changing the whole setup.\n\nIf you want the faster DIY route after checking that, the closest fit is here: https://schemaagent.gumroad.com/l/rfces",
+    "follow_up_draft": "Quick follow-up on 'Remove publication and modified dates from schema for one page': if you want the faster DIY route, the closest fit is here: https://schemaagent.gumroad.com/l/rfces. Questions: schemaagent@gmail.com.",
+    "status": "ready",
+    "contact_method": "forum_reply",
+    "contact_target": "https://wordpress.org/support/topic/remove-publication-and-modified-dates-from-schema-for-one-page/",
+    "sent_at": null
+  }
+]

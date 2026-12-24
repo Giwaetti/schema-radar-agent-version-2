@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-24T06:07:15+00:00",
-  "total": 0,
-  "by_stage": {},
-  "by_offer": {},
-  "by_source": {},
-  "by_status": {},
+  "generated_at": "2026-12-24T15:42:37+00:00",
+  "total": 1,
+  "by_stage": {
+    "watch": 1
+  },
+  "by_offer": {
+    "AI Visibility Kit": 1
+  },
+  "by_source": {
+    "WordPress Support - Yoast SEO": 1
+  },
+  "by_status": {
+    "ready": 1
+  },
   "diagnostics": {
-    "source_raw_count": 10,
+    "source_raw_count": 11,
     "search_raw_count": 0,
-    "source_scored_count": 0,
+    "source_scored_count": 1,
     "search_scored_count": 0,
     "stale_search_dropped_count": 0,
-    "final_lead_count": 0,
+    "final_lead_count": 1,
     "search_queries": [
       {
         "group": "wordpress",
